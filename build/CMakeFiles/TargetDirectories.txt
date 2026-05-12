@@ -1,0 +1,9 @@
+/root/blockfastnms/build/CMakeFiles/block_fastnms_plugin.dir
+/root/blockfastnms/build/CMakeFiles/test_inference.dir
+/root/blockfastnms/build/CMakeFiles/benchmark_comparison.dir
+/root/blockfastnms/build/CMakeFiles/edit_cache.dir
+/root/blockfastnms/build/CMakeFiles/rebuild_cache.dir
+/root/blockfastnms/build/CMakeFiles/list_install_components.dir
+/root/blockfastnms/build/CMakeFiles/install.dir
+/root/blockfastnms/build/CMakeFiles/install/local.dir
+/root/blockfastnms/build/CMakeFiles/install/strip.dir
